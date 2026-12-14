@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 205" fill="#FFF6CF">
+<defs>
+ <g id="letters" fill-rule="evenodd" stroke-linejoin="round">
+  <path d="M15 67Q14 60 24 58L55 52C96 45 121 68 120 107C120 148 96 166 58 171L38 174Q33 175 32 169ZM58 82L67 138C91 133 95 77 58 82Z"/>
+  <path d="M129 73Q129 69 134 68L158 66Q166 65 166 71L170 154Q170 159 163 160L140 161Q133 162 133 155Z"/>
+  <circle cx="146" cy="39" r="19"/>
+  <path d="M181 51Q181 45 188 45L208 46Q214 46 218 53L244 104L246 54Q246 48 252 48L273 49Q280 49 280 57L274 159Q274 165 267 164L247 162Q242 162 239 157L210 104L210 154Q210 160 204 160L185 159Q178 159 178 153Z"/>
+  <path d="M379 85Q382 89 377 93L359 103Q354 106 350 100C342 86 325 89 320 110C312 145 341 157 347 134L337 132Q332 131 333 126L336 112Q337 107 343 108L376 114Q384 115 382 124C378 157 362 179 331 173C296 168 279 139 286 106C292 71 317 54 344 59Q368 63 379 85Z"/>
+ </g>
+</defs>
+<g transform="rotate(-3 195 100)">
+ <use href="#letters" y="10" fill="#793824" stroke="#793824" stroke-width="8"/>
+ <use href="#letters" y="5" fill="#e58140" stroke="#793824" stroke-width="5"/>
+ <use href="#letters"/>
+ <g stroke="#FFF6CF" stroke-linecap="round" stroke-width="8" fill="none">
+ <path d="M104 17Q96 31 104 48M186 12Q195 24 190 35"/>
+ </g>
+</g>
+</svg>

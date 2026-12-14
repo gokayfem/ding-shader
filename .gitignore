@@ -1,0 +1,9 @@
+.DS_Store
+.zig-cache/
+zig-out/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.zip
