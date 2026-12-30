@@ -37,3 +37,25 @@ python3 -m http.server 8000 --bind 127.0.0.1
 - [player.js](player.js) handles the timeline, playback, seeking and adaptive sampling. [shore.m4a](shore.m4a) contains the music, surf, footsteps, bell and replies.
 
 To rebuild after editing the rig, install Zig 0.14.1 and run `bash build.sh` from the repository root. Set `ZIG` to the Zig executable path if needed. The build targets wasm32-wasi in reactor mode. Changes to JavaScript, CSS and GLSL only need a browser refresh.
+
+## Citation
+
+If you use this repository in your work, please cite it using the BibTeX below or the [citation metadata](CITATION.cff). Please also cite any third-party work you use.
+
+Repository maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026dingshader,
+  author       = {Gökay Aydoğan},
+  title        = {{DING}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/ding-shader}},
+  note         = {GitHub repository, fal.ai},
+  url          = {https://github.com/gokayfem/ding-shader}
+}
+```
+
+</details>
